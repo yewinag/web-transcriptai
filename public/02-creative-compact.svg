@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Smart Play logo mark">
+
+        <defs>
+          <linearGradient id="playGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="white" stop-opacity=".25"/>
+            <stop offset=".42" stop-color="white" stop-opacity="0"/>
+            <stop offset="1" stop-color="#111827" stop-opacity=".18"/>
+          </linearGradient>
+          <linearGradient id="bubbleGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#FFFFFF"/>
+            <stop offset="1" stop-color="#ECFDF5"/>
+          </linearGradient>
+          <filter id="softShadow" x="-30%" y="-30%" width="160%" height="170%">
+            <feGaussianBlur in="SourceAlpha" stdDeviation="10"/>
+            <feOffset dy="10"/>
+            <feComponentTransfer><feFuncA type="linear" slope=".22"/></feComponentTransfer>
+            <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+        </defs>
+        
+<circle cx="128" cy="110" r="80" fill="#22C55E" opacity=".07"/>
+<path d="M85 348 C132 397 224 411 302 385" stroke="#22C55E" stroke-width="13" stroke-linecap="round" fill="none"/>
+<rect x="91" y="132" width="260" height="204" rx="58" fill="#FF0033" stroke="none" stroke-width="0"/>
+<path d="M 111 140 H 331 Q 343 140 343 160 V 219.72 Q 234.0 244.2 111 295.20000000000005 Z" fill="url(#playGrad)" opacity=".8"/>
+<path d="M 203 196 Q 193 190 193 208 V 280 Q 193 298 210 288 L 288 248 Q 303 240 288 232 Z" fill="#FFFFFF"/>
+<path d="M 263 244 H 381 Q 409 244 409 272 V 339 Q 409 367 381 367 H 303 L 269 408 L 277 367 H 263 Q 235 367 235 339 V 272 Q 235 244 263 244 Z" fill="url(#bubbleGrad)" filter="url(#softShadow)"/>
+
+          <path d="M 277 292 H 366" stroke="#22C55E" stroke-width="15" stroke-linecap="round"/>
+          <path d="M 277 322 H 351" stroke="#22C55E" stroke-width="15" stroke-linecap="round"/>
+          <path d="M 277 352 H 331" stroke="#22C55E" stroke-width="15" stroke-linecap="round"/>
+        
+<path d="M373 104 L386 76 M407 120 L429 96" stroke="#22C55E" stroke-width="15" stroke-linecap="round"/>
+</svg>

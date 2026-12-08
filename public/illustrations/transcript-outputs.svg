@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280" aria-hidden="true">
+  <path d="M 26 84 C 40 20 130 6 190 22 C 252 38 304 84 300 150 C 296 216 246 262 176 258 C 110 254 54 244 30 206 C 12 176 14 110 26 84 Z" fill="#DCFCE7"/>
+  <ellipse cx="160" cy="270" rx="136" ry="6" fill="#172033" opacity=".12"/>
+  <g stroke="#22C55E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <defs>
+      <marker id="transcript-arrowhead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 0 L 10 5 L 0 10 z" fill="#22C55E" stroke="none"/>
+      </marker>
+    </defs>
+    <path d="M 152 150 C 172 150 174 38 196 38" marker-end="url(#transcript-arrowhead)"/>
+    <path d="M 152 150 C 176 150 178 106 196 106" marker-end="url(#transcript-arrowhead)"/>
+    <path d="M 152 150 C 176 150 178 174 196 174" marker-end="url(#transcript-arrowhead)"/>
+    <path d="M 152 150 C 172 150 174 242 196 242" marker-end="url(#transcript-arrowhead)"/>
+  </g>
+  <g stroke="#172033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M 36 56 H 112 L 144 88 V 214 Q 144 226 132 226 H 36 Q 24 226 24 214 V 68 Q 24 56 36 56 Z" fill="#FFFFFF"/>
+    <path d="M 112 56 V 88 H 144 Z" fill="#EDE9FE"/>
+    <rect x="40" y="100" width="44" height="30" rx="9" fill="#FF0033"/>
+    <path d="M 54 107 L 54 123 L 67 115 Z" fill="#FFFFFF" stroke-width="3"/>
+    <path d="M 40 150 H 120 M 40 166 H 110 M 40 182 H 118 M 40 198 H 96" fill="none" stroke-width="5"/>
+    <rect x="200" y="12" width="108" height="52" rx="14" fill="#FCE7F3"/>
+    <rect x="212" y="26" width="18" height="24" rx="3" fill="#FFFFFF" stroke-width="3"/>
+    <path d="M 216 34 H 226 M 216 40 H 226" fill="none" stroke-width="3"/>
+    <rect x="200" y="80" width="108" height="52" rx="14" fill="#FEF3C7"/>
+    <circle cx="221" cy="100" r="9" fill="#FDE68A" stroke-width="3"/>
+    <path d="M 217 110 H 225 M 218 115 H 224" fill="none" stroke-width="3"/>
+    <rect x="200" y="148" width="108" height="52" rx="14" fill="#EDE9FE"/>
+    <path d="M 214 164 H 240 M 214 172 H 252 M 214 180 H 232" fill="none" stroke-width="4"/>
+    <rect x="200" y="216" width="108" height="52" rx="14" fill="#FFE4E6"/>
+    <rect x="212" y="226" width="12" height="12" rx="3" fill="#FFFFFF" stroke-width="3"/>
+    <path d="M 214 232 L 217 235 L 222 228" fill="none" stroke="#22C55E" stroke-width="3"/>
+    <path d="M 232 232 H 296 M 232 246 H 288" fill="none" stroke-width="4"/>
+  </g>
+  <path d="M 286 6 l 5 11 l 11 5 l -11 5 l -5 11 l -5 -11 l -11 -5 l 11 -5 Z" fill="#FDE68A" stroke="#172033" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M 12 40 q 6 -8 12 0 t 12 0" fill="none" stroke="#FACC15" stroke-width="4" stroke-linecap="round"/>
+</svg>

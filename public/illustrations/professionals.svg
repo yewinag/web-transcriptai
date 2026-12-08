@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" role="img" aria-label="Reports, documents and a magnifying glass">
+  <ellipse cx="120" cy="192" rx="112" ry="7" fill="#1F2937" opacity=".12"/>
+  <g stroke="#1F2937" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="48" y="26" width="110" height="134" rx="12" fill="#EDE9FE"/>
+    <rect x="64" y="42" width="110" height="134" rx="12" fill="#FFFFFF"/>
+    <path d="M 82 70 H 158 M 82 88 H 148 M 82 106 H 156" fill="none"/>
+    <rect x="82" y="126" width="14" height="42" rx="3" fill="#DCFCE7"/>
+    <rect x="102" y="138" width="14" height="30" rx="3" fill="#CCFBF1"/>
+    <rect x="122" y="150" width="14" height="18" rx="3" fill="#FFE4E6"/>
+    <line x1="190" y1="140" x2="214" y2="164" stroke="#22C55E" stroke-width="14"/>
+    <circle cx="168" cy="118" r="30" fill="#CCFBF1" fill-opacity=".75"/>
+  </g>
+  <path d="M 150 104 Q 154 96 162 94" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 36 56 l 4 9 l 9 4 l -9 4 l -4 9 l -4 -9 l -9 -4 l 9 -4 Z" fill="#FDE68A" stroke="#1F2937" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

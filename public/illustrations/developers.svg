@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" role="img" aria-label="Laptop code editor, terminal and gear">
+  <ellipse cx="120" cy="192" rx="112" ry="7" fill="#1F2937" opacity=".12"/>
+  <g stroke="#1F2937" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(200 46)" fill="#EDE9FE">
+      <circle r="18"/>
+      <rect x="-5" y="-27" width="10" height="12" rx="3" transform="rotate(0)"/>
+      <rect x="-5" y="-27" width="10" height="12" rx="3" transform="rotate(60)"/>
+      <rect x="-5" y="-27" width="10" height="12" rx="3" transform="rotate(120)"/>
+      <rect x="-5" y="-27" width="10" height="12" rx="3" transform="rotate(180)"/>
+      <rect x="-5" y="-27" width="10" height="12" rx="3" transform="rotate(240)"/>
+      <rect x="-5" y="-27" width="10" height="12" rx="3" transform="rotate(300)"/>
+      <circle r="7" fill="#FFFFFF"/>
+    </g>
+    <rect x="20" y="40" width="156" height="112" rx="14" fill="#1F2937"/>
+    <circle cx="38" cy="58" r="4" fill="#FF0033" stroke="none"/>
+    <circle cx="52" cy="58" r="4" fill="#FDE68A" stroke="none"/>
+    <circle cx="66" cy="58" r="4" fill="#22C55E" stroke="none"/>
+    <path d="M 38 84 H 110 M 52 102 H 136 M 52 120 H 92 M 38 138 H 120" fill="none" stroke="#CCFBF1" stroke-width="6"/>
+    <rect x="70" y="122" width="150" height="66" rx="12" fill="#FFFFFF"/>
+    <path d="M 88 142 L 98 150 L 88 158" fill="none" stroke="#22C55E" stroke-width="5"/>
+    <path d="M 108 154 H 134" fill="none" stroke="#1F2937" stroke-width="5"/>
+  </g>
+</svg>

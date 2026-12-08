@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" role="img" aria-label="Camera, microphone and clapperboard">
+  <ellipse cx="120" cy="192" rx="112" ry="7" fill="#1F2937" opacity=".12"/>
+  <g stroke="#1F2937" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="28" y="36" width="96" height="30" rx="6" fill="#FFFFFF" transform="rotate(-6 76 51)"/>
+    <rect x="28" y="20" width="96" height="16" rx="4" fill="#1F2937" transform="rotate(-6 76 28)"/>
+    <path d="M 46 22 L 58 38 M 70 20 L 82 36 M 94 18 L 106 34" stroke="#FFFFFF" stroke-width="5" transform="rotate(-6 76 28)"/>
+    <rect x="30" y="80" width="106" height="72" rx="14" fill="#FFE4E6"/>
+    <path d="M 136 100 L 176 84 V 146 L 136 130 Z" fill="#FCE7F3"/>
+    <rect x="196" y="30" width="26" height="48" rx="13" fill="#CCFBF1"/>
+    <path d="M 186 66 Q 186 102 209 102 Q 232 102 232 66" fill="none"/>
+    <path d="M 209 102 V 160" fill="none"/>
+    <path d="M 186 164 H 232" fill="none" stroke-width="6"/>
+  </g>
+  <circle cx="54" cy="104" r="6" fill="#FF0033" stroke="#1F2937" stroke-width="3"/>
+  <path d="M 150 40 l 4 9 l 9 4 l -9 4 l -4 9 l -4 -9 l -9 -4 l 9 -4 Z" fill="#FDE68A" stroke="#1F2937" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

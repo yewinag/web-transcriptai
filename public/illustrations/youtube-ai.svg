@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="YouTube video turned into an AI summary">
+  <ellipse cx="160" cy="224" rx="130" ry="8" fill="#1F2937" opacity=".12"/>
+  <g stroke="#1F2937" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="28" y="50" width="206" height="144" rx="28" fill="#FF0033"/>
+    <path d="M 118 88 L 118 156 L 176 122 Z" fill="#FFFFFF"/>
+    <rect x="50" y="170" width="160" height="10" rx="5" fill="#FFFFFF" opacity=".55" stroke="none"/>
+    <rect x="50" y="170" width="92" height="10" rx="5" fill="#FDE68A" stroke="none"/>
+    <rect x="172" y="112" width="130" height="106" rx="24" fill="#EDE9FE"/>
+    <path d="M 192 138 H 282 M 192 158 H 264 M 192 178 H 276" fill="none"/>
+    <path d="M 270 54 L 276 70 L 292 76 L 276 82 L 270 98 L 264 82 L 248 76 L 264 70 Z" fill="#FDE68A"/>
+    <path d="M 302 96 L 305 104 L 313 107 L 305 110 L 302 118 L 299 110 L 291 107 L 299 104 Z" fill="#CCFBF1" stroke-width="3"/>
+  </g>
+  <circle cx="44" cy="208" r="9" fill="#22C55E" opacity=".35"/>
+</svg>

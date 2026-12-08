@@ -1,0 +1,245 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens — source: fe/DESIGN.md.
+ * Pill colors marked "provisional" have no exact value in DESIGN.md yet.
+ */
+@theme {
+  /* Fonts (CSS variables provided by next/font in src/lib/fonts.ts) */
+  --font-sans: var(--font-geist-sans), var(--font-pyidaungsu), ui-sans-serif,
+    system-ui, sans-serif;
+  --font-myanmar: var(--font-pyidaungsu), var(--font-geist-sans), sans-serif;
+
+  /* Base */
+  --color-background: #ffffff;
+  --color-foreground: #1f2937; /* charcoal text */
+  --color-muted: #6b7280; /* muted gray (metadata, subtitles) */
+  --color-border: #e5e7eb; /* card borders */
+  --color-error: #dc2626; /* inline validation message */
+
+  /* Brand */
+  --color-brand: #22c55e; /* hero / URL banner background (green) */
+  --color-brand-foreground: #1f2937;
+  --color-accent: #f59e0b; /* primary submit button, bookmark strip */
+  --color-accent-strong: #ea580c; /* "Copy" button */
+  --color-accent-soft: #fdba74; /* "Back To Top" button */
+  --color-accent-soft-hover: #fb923c;
+
+  /* Dark surfaces (announcement bar, footer) */
+  --color-ink: #0b0b19;
+  --color-ink-foreground: #ffffff;
+
+  /* Tinted panels (result workspace) */
+  --color-cream: #fff7ed; /* output language box */
+  --color-cream-light: #fffbeb; /* popular features box */
+  --color-amber-line: #fde68a; /* AI tool category borders */
+
+  /* Section pill badges (provisional) */
+  --color-pill-coral: #f87171;
+  --color-pill-purple: #a78bfa;
+  --color-pill-green: #15803d;
+  --color-pill-mint: #a7f3d0;
+  --color-pill-pink: #fbcfe8;
+  --color-pill-yellow: #fef08a;
+
+  /* Homepage Hero V2 (white background) */
+  --color-brand-strong: #15803d; /* hover state, hero label text */
+  --color-navy: #172033; /* headings and primary text on the hero */
+  --color-subtle: #64748b; /* secondary text on the hero */
+  --color-mint: #dcfce7; /* highlight and mint output card */
+  --color-card-pink: #fce7f3; /* transcript output card */
+  --color-card-yellow: #fef3c7; /* key insights output card */
+
+  /* Result page accents (pastel tints for feature cards and categories) */
+  --color-emerald: #16a34a; /* primary Copy button */
+  --color-lavender: #ede9fe; /* Proper Notes badge */
+  --color-tint-mint: #ecfdf5; /* Summary card and category tint */
+  --color-tint-yellow: #fefce8; /* Key Insights card and category tint */
+  --color-tint-pink: #fdf2f8; /* Clean Transcript card and category tint */
+  --color-tint-lavender: #f5f3ff; /* Proper Notes card and category tint */
+  --color-line-mint: #bbf7d0; /* Summary card border */
+  --color-line-yellow: #fde68a; /* Key Insights card border */
+  --color-line-pink: #fbcfe8; /* Clean Transcript card border */
+  --color-line-lavender: #ddd6fe; /* Proper Notes card border */
+
+  /* Radii */
+  --radius-input: 8px;
+  --radius-panel: 10px;
+  --radius-box: 12px;
+  --radius-card: 16px;
+  --radius-pill: 999px;
+
+  /* Layout widths */
+  --container-reading: 720px; /* homepage below-the-fold column */
+  --container-workspace: 1280px; /* result workspace */
+}
+
+:root {
+  --nav-height: 60px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+}
+
+/* Myanmar script needs extra line height to avoid clipped stacked glyphs. */
+:lang(my) {
+  font-family: var(--font-myanmar);
+  line-height: 1.8;
+}
+
+/* Homepage motion. Scroll-linked effects need animation-timeline; browsers
+   without it show the content unanimated. Everything is off for users who
+   prefer reduced motion. */
+@keyframes brush-in {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@keyframes reveal-up {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.45; transform: scale(0.85) rotate(0deg); }
+  50% { opacity: 1; transform: scale(1.1) rotate(16deg); }
+}
+
+.brush-reveal {
+  transform-origin: left center;
+}
+
+@supports (animation-timeline: view()) {
+  .brush-reveal {
+    animation: brush-in 0.9s ease-out both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 35%;
+  }
+
+  .reveal {
+    animation: reveal-up 0.8s ease-out both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+  }
+}
+
+.float-slow {
+  animation: float 6s ease-in-out infinite;
+}
+
+.sparkle {
+  animation: twinkle 2.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brush-reveal,
+  .reveal,
+  .float-slow,
+  .sparkle,
+  .hero-rise {
+    animation: none !important;
+  }
+}
+
+@keyframes hero-rise {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
+}
+
+.hero-rise {
+  animation: hero-rise 0.7s ease-out both;
+}
+
+/* Timo, the support mascot. Movement is on the image only, so the chat button's
+   own hover and focus transitions are not disturbed. */
+@keyframes timo-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+@keyframes timo-greet {
+  0% { opacity: 0; transform: translateY(12px) scale(0.9); }
+  40% { opacity: 1; transform: translateY(0) scale(1); }
+  60% { transform: rotate(-4deg); }
+  75% { transform: rotate(3deg); }
+  90% { transform: rotate(-1.5deg); }
+  100% { transform: rotate(0); }
+}
+
+@keyframes timo-bounce {
+  0%, 100% { transform: scale(1); }
+  35% { transform: scale(0.92); }
+  65% { transform: scale(1.06); }
+}
+
+@keyframes timo-success-pop {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.08) rotate(-3deg); }
+}
+
+.timo-idle {
+  animation: timo-float 3.5s ease-in-out infinite;
+}
+
+.timo-welcome {
+  animation: timo-greet 1.1s ease-out both;
+}
+
+.timo-success {
+  animation: timo-success-pop 0.9s ease-in-out 2;
+}
+
+.timo-bouncing {
+  animation: timo-bounce 0.45s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .timo-idle,
+  .timo-welcome,
+  .timo-success,
+  .timo-bouncing {
+    animation: none !important;
+  }
+}
+
+
+/* Footer accents: sparkles float and twinkle, pills lift on hover. Off for
+   users who prefer reduced motion. */
+.footer-float {
+  animation: float 5s ease-in-out infinite;
+}
+
+.footer-twinkle {
+  animation: twinkle 3.2s ease-in-out infinite;
+}
+
+.pill-lift {
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+.pill-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-float,
+  .footer-twinkle {
+    animation: none;
+  }
+
+  .pill-lift:hover {
+    transform: none;
+  }
+}

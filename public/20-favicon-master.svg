@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Smart Play logo mark">
+
+<rect x="20" y="20" width="472" height="472" rx="112" fill="#FFFFFF"/>
+
+<rect x="105" y="145" width="230" height="180" rx="58" fill="#FF0033" stroke="none" stroke-width="0"/>
+
+<path d="M 217 209 Q 207 203 207 221 V 293 Q 207 311 224 301 L 302 261 Q 317 253 302 245 Z" fill="#FFFFFF"/>
+<path d="M268 250 H362 Q390 250 390 278 V330 Q390 358 362 358 H310 L278 388 L284 358 H268 Q240 358 240 330 V278 Q240 250 268 250Z" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<path d="M272 287 H353 M272 309 H340" stroke="#22C55E" stroke-width="13" stroke-linecap="round"/>
+
+</svg>
